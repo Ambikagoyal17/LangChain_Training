@@ -63,7 +63,7 @@ def multiply(x: float, y: float) -> float:
 
 
 if __name__ == "__main__":
-    print("Hello Ambika 👋 You are learning Tool Calling")
+    print("Hello Ambika You are learning Tool Calling")
 
     prompt = ChatPromptTemplate.from_messages(
         [
